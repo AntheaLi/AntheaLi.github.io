@@ -1,5 +1,7 @@
 <!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RW1J13JRY6"></script>
 <script>
@@ -15,7 +17,357 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261109c">
+  <!-- Replaced legacy stylesheet with scoped layout rules below. -->
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #25282b;
+      --muted: #5c646c;
+      --accent: #185b92;
+      --line: #dfe5ea;
+      --soft: #f4f7f9;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 20px 40px;
+      background: #fff;
+      color: var(--text);
+      font-family: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    name {
+      display: block;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.25;
+      color: #172430;
+    }
+
+    heading {
+      display: block;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #172430;
+      margin-bottom: 9px;
+    }
+
+    papertitle {
+      font-weight: inherit;
+    }
+
+    .profile-table {
+      table-layout: fixed;
+    }
+
+    .profile-bio {
+      width: 68% !important;
+      padding: 12px 20px 12px 0 !important;
+    }
+
+    .profile-photo {
+      width: 32% !important;
+      max-width: none !important;
+      padding: 12px 0 12px 12px !important;
+      vertical-align: middle;
+      text-align: center;
+    }
+
+    .profile-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .profile-photo p {
+      margin: 6px 0 0;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    #publications {
+      margin: 24px 0 28px;
+      min-width: 0;
+    }
+
+    .sectionhead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sectionhead h2 {
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #172430;
+      margin: 0;
+    }
+
+    .view-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--soft);
+    }
+
+    .view-controls button {
+      appearance: none;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .view-controls button[aria-pressed="true"] {
+      background: #fff;
+      color: var(--accent);
+      font-weight: 600;
+      box-shadow: 0 1px 3px #18283820;
+    }
+
+    .work-group {
+      margin-top: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .group-title {
+      margin: 0 0 7px;
+      color: #172430;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .group-desc {
+      margin: 0 0 15px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .pub {
+      display: grid;
+      grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
+      align-items: start;
+      gap: 18px;
+      padding: 15px 0;
+      min-width: 0;
+    }
+
+    .pub + .pub {
+      border-top: 1px solid #eef1f3;
+    }
+
+    .pub > img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 155px;
+      object-fit: contain;
+      object-position: center top;
+      align-self: start;
+    }
+
+    .pub > div {
+      min-width: 0;
+    }
+
+    .pub.no-thumb {
+      grid-template-columns: minmax(0, 1fr);
+      padding-left: 208px;
+    }
+
+    .pub h3 {
+      margin: 0 0 5px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .rl-report-title {
+      margin: 0 0 3px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .rl-report + .rl-report {
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid #eef1f3;
+    }
+
+    .authors {
+      margin-bottom: 2px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #353b40;
+    }
+
+    .authors a {
+      color: inherit;
+    }
+
+    .pubmeta {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-size: 12px;
+      font-style: italic;
+    }
+
+    .pub p {
+      margin: 0 0 6px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 2px 10px;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .related-works {
+      margin: 12px 0 0;
+      padding: 10px 13px;
+      border-left: 2px solid var(--line);
+      background: #fafbfc;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .related-title {
+      margin: 0 0 5px;
+      font-weight: 600;
+      color: #38434c;
+    }
+
+    .related-line {
+      margin: 3px 0;
+    }
+
+    .exp-item {
+      margin: 0 0 12px;
+    }
+
+    .exp-item p {
+      margin: 3px 0 0;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 16px 30px;
+        font-size: 13px;
+      }
+
+      .profile-table, .profile-table > tbody, .profile-row {
+        display: block;
+        width: 100%;
+      }
+
+      .profile-row {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+      }
+
+      .profile-bio {
+        display: block;
+        width: 100% !important;
+        padding: 12px 0 0 !important;
+      }
+
+      .profile-photo {
+        display: block;
+        width: min(50%, 180px) !important;
+        padding: 0 !important;
+      }
+
+      name {
+        font-size: 26px;
+      }
+
+      .pub {
+        grid-template-columns: minmax(0, 105px) minmax(0, 1fr);
+        gap: 12px;
+        padding: 13px 0;
+      }
+
+      .pub.no-thumb {
+        padding-left: 0;
+      }
+
+      .pub > img {
+        max-height: 100px;
+      }
+
+      .pub h3 {
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .pub {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .pub > img {
+        width: min(155px, 100%);
+        max-height: 110px;
+      }
+    }
+  </style>
   <link rel="icon" type="image/png" href="images/antheali.png">
 </head>
 
@@ -24,7 +376,7 @@
     <tr style="padding:0px">
       <td style="padding:0px">
 
-        <!-- ════════ HEADER ════════ -->
+<!-- ════════ HEADER ════════ -->
         <table class="profile-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr class="profile-row" style="padding:0px">
             <td class="profile-bio" style="padding:2.5%;width:65%;vertical-align:middle">
@@ -37,13 +389,10 @@
 
                   My research focuses on developing learning algorithms and computational methods for complex problems. My previous work spans model architecture, reinforcement learning, optimization, and multimodal generative modeling, alongside applications in numerical PDE solvers, physics simulation, and automated sensor circuit design.
                 </p>
-                
                 <p>
                   I enjoy research on the science of building intelligence, architecture and learning dynamics, and to bringing intelligence into science and engineering, as well as the co-evolution of intelligence and hardware with plasticity.
-              
                 </p>
-                
-                <!-- <p>
+<!-- <p>
                  Recently, I became interested in bringing advancement to the broader scope of scientific and engineering development, from codesign to coevolve.
                   <button type="button" class="bio-more-btn" aria-expanded="false" aria-controls="bio-more"
                     onclick="var m=document.getElementById('bio-more'),o=m.hidden;m.hidden=!o;this.setAttribute('aria-expanded',o);this.textContent=o?'less \u25BE':'more \u25B8';">more &#9656;</button>
@@ -79,7 +428,8 @@
             <div class="work-group" data-group="training">
               <h3 class="group-title">Learning Algorithms &amp; Model Training</h3>
               <p class="group-desc">I investigate how architecture, learning objectives, optimization, and compute shape model training. My work spans attention mechanisms, hardware-aware model design, and efficient reinforcement learning, with a current interest in pretraining and the acquisition of new capabilities across training stages.</p>
-              <article class="pub no-thumb" data-rank="0" data-topic="training" data-year="2026" id="work-10">
+              <article class="pub" data-rank="0" data-topic="training" data-year="2026" id="work-10">
+                <img alt="Conceptual geometric view of attention: key hyperplanes, activation, scale control and decoding" decoding="async" loading="lazy" src="images/projective_attention.png"/>
                 <div class="pub-content">
                   <h3><a href="https://weakriver.github.io/#/post/projective-attention">Projective Attention: A Geometric Design Space for Attention</a></h3>
                   <div class="authors"><strong>Yichen Li</strong></div>
@@ -95,18 +445,32 @@
                   </div>
                 </div>
               </article>
-              <article class="pub no-thumb" data-rank="1" data-topic="training" data-year="2025" id="work-15">
+              <article class="pub" data-rank="1" data-topic="training" data-year="2025" id="work-15">
+                <img alt="Schematic of ESES forward-only parameter perturbations and VARL short rollouts with selective extensions" decoding="async" loading="lazy" src="images/efficient_rl.png"/>
                 <div class="pub-content">
-                  <h3><a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank"><papertitle>ESES: Efficient and Stable Evolutionary RL for LLM Post-training</papertitle></a></h3>
-                  <div class="authors"><strong>Yichen Li</strong> , Songlin Yang, Yulu Gan, Kai Zhang, Hanwen Jiang, Hao Tan, Sai Bi</div>
-                  <div class="pubmeta">Technical report · 2025</div>
-                  <p>Forward-pass-only RL on Qwen2.5-3B using batch-served low-rank parameter perturbations; studies the trade-offs among population size, perturbation rank and noise scale.</p>
-                  <div class="links">
-                    <a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank">[write-up]</a>
+                  <h3>Efficient RL for Post-Training LLMs and Autoregressive Generative Models</h3>
+                  <div class="rl-report">
+                    <h4 class="rl-report-title"><a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank"><papertitle>ESES: Efficient and Stable Evolutionary RL for LLM Post-training</papertitle></a></h4>
+                    <div class="authors"><strong>Yichen Li</strong> , Songlin Yang, Yulu Gan, Kai Zhang, Hanwen Jiang, Hao Tan, Sai Bi</div>
+                    <div class="pubmeta">Technical report · 2025</div>
+                    <p>Forward-pass-only RL on Qwen2.5-3B using batch-served low-rank parameter perturbations; studies the trade-offs among population size, perturbation rank and noise scale.</p>
+                    <div class="links">
+                      <a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank">[write-up]</a>
+                    </div>
+                  </div>
+                  <div class="rl-report" id="work-16">
+                    <h4 class="rl-report-title"><a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank"><papertitle>VARL: Reinforcing Autoregressive Video Generation</papertitle></a></h4>
+                    <div class="authors"><strong>Yichen Li</strong> , Hao Tan, Kai Zhang, Hanwen Jiang, Sai Bi</div>
+                    <div class="pubmeta">Technical report · 2025</div>
+                    <p>Densifies RL feedback along autoregressive video rollouts by scoring short block sequences and selectively extending them, reducing the cost of collecting intermediate rewards.</p>
+                    <div class="links">
+                      <a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank">[write-up]</a>
+                    </div>
                   </div>
                 </div>
               </article>
-              <article class="pub no-thumb" data-rank="2" data-topic="training" data-year="2026" id="work-9">
+              <article class="pub" data-rank="2" data-topic="training" data-year="2026" id="work-9">
+                <img alt="Architecture compiler schematic: model budget and hardware target produce architecture trade-offs" decoding="async" loading="lazy" src="images/architecture_compiler.png"/>
                 <div class="pub-content">
                   <h3><a href="https://github.com/AntheaLi/AC">AC: Model Architecture Compiler under Hardware Constraints</a></h3>
                   <div class="authors"><strong>Yichen Li</strong></div>
@@ -116,17 +480,6 @@
                     <a href="https://github.com/AntheaLi/AC" rel="noopener noreferrer" target="_blank">[code]</a>
                     <a href="https://antheali.github.io/ac-demo/" rel="noopener noreferrer" target="_blank">[demo]</a>
                     <a href="https://github.com/AntheaLi/AC/blob/main/assets/anchor_report.md" rel="noopener noreferrer" target="_blank">[validation report]</a>
-                  </div>
-                </div>
-              </article>
-              <article class="pub no-thumb" data-rank="3" data-topic="training" data-year="2025" id="work-16">
-                <div class="pub-content">
-                  <h3><a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank"><papertitle>VARL: Reinforcing Autoregressive Video Generation</papertitle></a></h3>
-                  <div class="authors"><strong>Yichen Li</strong> , Hao Tan, Kai Zhang, Hanwen Jiang, Sai Bi</div>
-                  <div class="pubmeta">Technical report · 2025</div>
-                  <p>Densifies RL feedback along autoregressive video rollouts by scoring short block sequences and selectively extending them, reducing the cost of collecting intermediate rewards.</p>
-                  <div class="links">
-                    <a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank">[write-up]</a>
                   </div>
                 </div>
               </article>
@@ -321,7 +674,7 @@
                 <img alt="" decoding="async" loading="lazy" src="https://antheali.github.io/images/vqa.png"/>
                 <div>
                   <h3><a href="https://arxiv.org/pdf/1811.07212">Revisiting Image-Language for Open-ended Phrase Detection</a></h3>
-                  <div class="authors"><a href="http://bryanplummer.com/" rel="noopener noreferrer" target="_blank">Bryan Plummer</a>, <a href="http://scholar.google.com/citations?user=4x3DhzAAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Kevin Shih</a>, <strong>Yichen Li</strong>, <a href="https://www.richardkxu.com/" rel="noopener noreferrer" target="_blank">Ke Xu</a>, <a href="http://slazebni.cs.illinois.edu/" rel="noopener noreferrer" target="_blank">Svetlana Lazebnik</a>, <a href="http://www.cs.bu.edu/~sclaroff/" rel="noopener noreferrer" target="_blank">Stan Sclaroff</a>, <a href="http://ai.bu.edu/ksaenko.html" rel="noopener noreferrer" target="_blank">Kate Saenko</a></div>
+                  <div class="authors"><a href="http://bryanplummer.com/" rel="noopener noreferrer" target="_blank">Bryan Plummer</a>, <a href="https://scholar.google.com/citations?user=4x3DhzAAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Kevin Shih</a>, <strong>Yichen Li</strong>, <a href="https://www.richardkxu.com/" rel="noopener noreferrer" target="_blank">Ke Xu</a>, <a href="http://slazebni.cs.illinois.edu/" rel="noopener noreferrer" target="_blank">Svetlana Lazebnik</a>, <a href="http://www.cs.bu.edu/~sclaroff/" rel="noopener noreferrer" target="_blank">Stan Sclaroff</a>, <a href="http://ai.bu.edu/ksaenko.html" rel="noopener noreferrer" target="_blank">Kate Saenko</a></div>
                   <div class="pubmeta">TPAMI, 2019</div>
                   <p>Open-ended visual phrase detection and image-language learning.</p>
                   <div class="links">
@@ -339,7 +692,6 @@
             </div>
           </div>
         </section>
-        
         <script>
           (() => {
             const list = document.getElementById('work-list');
@@ -376,11 +728,10 @@
             buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.view)));
           })();
         </script>
-        
 
 
 
-        <!-- ════════ PROFESSIONAL EXPERIENCE ════════ -->
+<!-- ════════ PROFESSIONAL EXPERIENCE ════════ -->
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
             <td style="padding:10px;width:100%;vertical-align:middle">
@@ -418,7 +769,7 @@
         </tbody></table>
         <br>
 
-        <!-- ════════ ACADEMIC SERVICES ════════ -->
+<!-- ════════ ACADEMIC SERVICES ════════ -->
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10"><tbody>
           <tr><td><heading>Academic Services</heading></td></tr>
           <tr>
@@ -433,7 +784,7 @@
         </tbody></table>
         <br>
 
-        <!-- ════════ TEACHING ════════ -->
+<!-- ════════ TEACHING ════════ -->
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10"><tbody>
           <tr><td><heading>Teaching</heading></td></tr>
           <tr>
@@ -460,7 +811,7 @@
         </tbody></table>
         <br>
 
-        <!-- ════════ AWARDS ════════ -->
+<!-- ════════ AWARDS ════════ -->
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
             <td style="padding:10px;width:100%;vertical-align:middle">
@@ -474,7 +825,7 @@
         </tbody></table>
         <br>
 
-        <!-- ════════ RANDOM THOUGHTS ════════ -->
+<!-- ════════ RANDOM THOUGHTS ════════ -->
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
             <td style="padding:10px;width:100%;vertical-align:middle">

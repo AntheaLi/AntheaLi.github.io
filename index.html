@@ -208,11 +208,13 @@
     .pub > img {
       display: block;
       width: 100%;
+      max-width: 160px;
       height: auto;
-      max-height: 155px;
+      max-height: 130px;
       object-fit: contain;
-      object-position: center top;
-      align-self: start;
+      object-position: center;
+      align-self: center;
+      justify-self: center;
     }
 
     .pub > div {
@@ -229,19 +231,6 @@
       font-size: 15px;
       font-weight: 600;
       line-height: 1.45;
-    }
-
-    .rl-report-title {
-      margin: 0 0 3px;
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.45;
-    }
-
-    .rl-report + .rl-report {
-      margin-top: 10px;
-      padding-top: 9px;
-      border-top: 1px solid #eef1f3;
     }
 
     .authors {
@@ -349,7 +338,8 @@
       }
 
       .pub > img {
-        max-height: 100px;
+        max-width: 90px;
+        max-height: 85px;
       }
 
       .pub h3 {
@@ -363,8 +353,9 @@
       }
 
       .pub > img {
-        width: min(155px, 100%);
-        max-height: 110px;
+        width: min(135px, 100%);
+        max-width: 135px;
+        max-height: 100px;
       }
     }
   </style>
@@ -448,24 +439,13 @@
               <article class="pub" data-rank="1" data-topic="training" data-year="2025" id="work-15">
                 <img alt="Schematic of ESES forward-only parameter perturbations and VARL short rollouts with selective extensions" decoding="async" loading="lazy" src="images/efficient_rl.png"/>
                 <div class="pub-content">
-                  <h3>Efficient RL for Post-Training LLMs and Autoregressive Generative Models</h3>
-                  <div class="rl-report">
-                    <h4 class="rl-report-title"><a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank"><papertitle>ESES: Efficient and Stable Evolutionary RL for LLM Post-training</papertitle></a></h4>
-                    <div class="authors"><strong>Yichen Li</strong> , Songlin Yang, Yulu Gan, Kai Zhang, Hanwen Jiang, Hao Tan, Sai Bi</div>
-                    <div class="pubmeta">Technical report · 2025</div>
-                    <p>Forward-pass-only RL on Qwen2.5-3B using batch-served low-rank parameter perturbations; studies the trade-offs among population size, perturbation rank and noise scale.</p>
-                    <div class="links">
-                      <a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank">[write-up]</a>
-                    </div>
-                  </div>
-                  <div class="rl-report" id="work-16">
-                    <h4 class="rl-report-title"><a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank"><papertitle>VARL: Reinforcing Autoregressive Video Generation</papertitle></a></h4>
-                    <div class="authors"><strong>Yichen Li</strong> , Hao Tan, Kai Zhang, Hanwen Jiang, Sai Bi</div>
-                    <div class="pubmeta">Technical report · 2025</div>
-                    <p>Densifies RL feedback along autoregressive video rollouts by scoring short block sequences and selectively extending them, reducing the cost of collecting intermediate rewards.</p>
-                    <div class="links">
-                      <a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank">[write-up]</a>
-                    </div>
+                  <h3>Efficient and Stable Evolutionary RL and Reinforcing Autoregressive Generative Models</h3>
+                  <div class="authors"><strong>Yichen Li</strong>, Songlin Yang, Yulu Gan, Kai Zhang, Hanwen Jiang, Hao Tan, Sai Bi</div>
+                  <div class="pubmeta">Technical reports · 2025</div>
+                  <p>Forward-pass-only RL on Qwen2.5-3B using batch-served low-rank parameter perturbations. Densifies RL feedback along autoregressive video rollouts through per-block scoring and selective extension.</p>
+                  <div class="links">
+                    <a href="https://antheali.notion.site/eses" rel="noopener noreferrer" target="_blank">[ESES]</a>
+                    <a href="https://antheali.notion.site/varl" rel="noopener noreferrer" target="_blank">[VARL]</a>
                   </div>
                 </div>
               </article>
